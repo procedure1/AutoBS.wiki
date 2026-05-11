@@ -1,7 +1,5 @@
 Welcome to the AutoBS wiki!
 
-Welcome to the AutoBS wiki!
-
 # AutoBS Menu Settings and Config file
 
 There is a settings menu in-game. Or you can tweak settings in the `Beat Saber/UserData/AutoBS.json` config file. (You can open this file with notepad or another text editor.)

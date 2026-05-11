@@ -1,0 +1,10 @@
+## Auto NJS Fixer
+
+Automated version of the classic NJS Fixer mod by Kylemc. Set it and forget it! Overrides Beat Saber PLAYER OPTIONS > JUMP DURATION TYPE and OFFSET
+
+| Option                       | Description |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Enable for Practice Mode** | When enabled, Auto NJS Fixer attempts to apply its adjustments in Practice Mode. It will be overridden if `PracticePlugin` is installed (activated or not). |
+| **Mode**                     | Default: **Preserve Travel Time**. Use Preserve Travel Time to keep a similar perceived note speed and keep the same duration of travel and reaction time intended by the map while letting you change the note spawn distance. Use **Set Note Speed** to set your desired note speed. Play all your maps at your favorite speed! (But large speed changes don't work well on maps with high note density.) **Score submission is disabled** if the speed ends up lower than the map’s original speed. (This can also happen with **Preserve Travel Time** when it adjusts for note spawn distance.) |
+| **Note Speed**               | Default: **10 m/s**. Overrides the map’s note speed (NJS). Setting this to **0** reverts to the map’s original NJS. **Score submission is disabled** if you set this below the map’s original speed. I use this to set my favorite speed for all maps. Doesn't work great on high note density maps sometimes. |
+| **Note Spawn Distance**      | Default: **30 m**. Overrides the map’s note spawn distance (JD). Setting this to **0** uses the map’s original spawn distance. It's difficult to see notes coming in 360 with short note spawn distances. |

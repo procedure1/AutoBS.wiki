@@ -1,4 +1,4 @@
-Welcome to the AutoBS wiki!
+Welcome to the AutoBS wiki! This is for version v1.42
 
 # AutoBS Menu Settings and Config file
 

@@ -1,6 +1,17 @@
 ## Mixed Reality Portals
 
-Creates menu and gameplay passthrough portals using VIRTUAL DESKTOP app > Streaming > VR Passthrough Environment. CONFIGURE - Color Green (r:0, g:255, b:0), Similarity: 10%, Smoothness: 25%, Opacity: 50%. And turn ON Passthrough ENVIRONMENT Checkbox.
+Create circular or rectangular portals to see Beat Saber through a floating mixed reality window. 
+
+- NOTE: Requires `Virtual Desktop App`. Turn on Streaming > VR Passthrough > Environment checkbox. 
+
+- And configure Virtual Desktop's VR Passthrough setting: Pure Green Color (red:0, green:255, blue:0), Similarity: 10%, Smoothness: 25%, Opacity: 50%. These settings work well for me but feel free to play with them.
+Its best to use custom color schemes to avoid pure green in your maps. (The AutoBS config file has 'MixedRealityGreenScreenColor' which lets you change the passthrough color if you prefer another color besides green.)
+Video tutorial link coming soon. 
+
+| | |
+|--|--|
+| ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://github.com/procedure1/AutoBS/blob/bs-1.42/Virtual-Desktop-Configuration-1.jpg) |  ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://github.com/procedure1/AutoBS/blob/bs-1.42/Virtual-Desktop-Configuration-2.jpg) |
+
 
 | Option                       | Description |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

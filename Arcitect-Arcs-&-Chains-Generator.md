@@ -1,6 +1,6 @@
 ## Arcitect – Arcs
 
-Generates Arcs if they do not exist already in a map. These are based on notes.
+Generates Arcs if they do not exist already in a map. This alters scoring, so scoring will be disabled. These are based on notes.
 
 | Option                        | Description                                                                                                                                                                                                                                                                                |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

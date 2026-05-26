@@ -1,6 +1,6 @@
 ## Auto Difficulty Reducer
 
-Automated version of the classic NJS Fixer mod by Kylemc. Set it and forget it! Overrides Beat Saber PLAYER OPTIONS > JUMP DURATION TYPE and OFFSET.
+Automated version of the DiffReducer mod by Kylemc. Thanks again, Kyle! Set it and forget it! The consequence is this alters the original map! Sorry to all the great mappers. But now novices can play most any map! Disables score submission if map is altered.
 
 | Option                       | Description |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -1,6 +1,6 @@
 ## Live Control
 
-Change the music volume, note speed (NJS) and note spawn distance (JD) during gameplay with your controller. Music reverts to default volume after a map is finished. Careful not to harm your ears or your headset!
+Change the music volume, note speed (NJS) and note spawn distance (JD) during gameplay with your controller. Music reverts to default volume after a map is finished. Careful not to harm your ears or your headset! Allows up to +6db of adjustment to volume.
 		
 | Option                       | Description |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

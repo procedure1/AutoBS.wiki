@@ -1,6 +1,6 @@
 ## Beat Sage Cleaner
 
-Fixes some typical problems for Beat Sage generated maps.
+Fixes some typical problems for Beat Sage generated maps. Disables scoring if the map is altered.
 
 | Option                           | Description                                                                                                                                                                                                                         |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

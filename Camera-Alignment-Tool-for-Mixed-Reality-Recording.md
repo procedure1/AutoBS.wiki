@@ -1,12 +1,61 @@
 ## Camera Alignment Tool for Mixed Reality Recording
 
-Mixed Reality Portals allow a new way (I think) to help record mixed reality videos using green screen to place your physical body into the virtual Beat Saber environment. For your virtual sabers to line up with your hands and controllers in the real world, your virtual camera must line up perfectly with your real camera. I have provided JSON config file settings to display a configurable grid in Beat Saber that can be used to help align the cameras. 
-Edit the `Beat Saber/UserData/AutoBS.json` config file in Notepad or other text editor. Set `EnableCameraAlignmentGrid1` = true to display the grid. (Optionally set `CameraAlignmentGridDisplayLines` = true to show full grid lines or false to show grid intersection markers only. `CameraAlignmentGrid1OriginFeet` defaults to grid axis origin x,y,z at 0,0,0. `CameraAlignmentGridUnitSizeFeet` defaults to 3 feet as the grid unit spacing size. A second grid is also available if needed.) 
-This will show a grid centered at the exact location where you stand when you reset your center space in Beat Saber when holding the meta button on your controller for Quest devices. 
-Stand exactly where you plan to record yourself. Mark your feet with tape and place a mark on the wall at the point you are staring at so that you can reset your playspace again to this exact position in the future.
-Using AutoBS Mixed Reality Portals, you can see the grid floating in your apartment. You can then place light stands (or similar objects) with tape marks lined up with the virtual grid intersection markers. I placed one stand at the left grid edge and a second light stand at the right grid edge. I also put a tape mark on the floor under each light stand. Then using CameraPlus (easier than using Camera2), you can position your virtual camera on top of your real camera which you can also see in the AutoBS portal. Then in Virtual Desktop, observe OBS (or whatever recording software you use to composite your greenscreen with Beat Saber). You can see the light stands with tape marks and your virtual grid markers together. You need to see OBS and Beat Saber at the same time in Virtual Desktop. Now in Virtual Desktop, right click Beat Saber to get CameraPlus camera settings to pop-up, where you can manipulate your virtual camera's FOV, rotation and position in precise increments until the tripod tape marks line up with the Virtual Grid markers. Your virtual and real camera are now aligned!
+Mixed Reality Portals allow a new way (I think) to help record mixed reality videos using green screen to place your physical body into the virtual Beat Saber environment. For your virtual sabers to line up with your hands and controllers in the real world, your virtual camera must line up perfectly with your real camera. 
+
+I have provided JSON config file settings to display a configurable grid in Beat Saber that can be used to help align the cameras. 
+Edit the `Beat Saber/UserData/AutoBS.json` config file in Notepad or other text editor. Set `EnableCameraAlignmentGrid1` = true to display the grid. (Optionally set `CameraAlignmentGridDisplayLines` = true to show full grid lines or false to show grid intersection markers only. `CameraAlignmentGrid1OriginFeet` defaults to grid axis origin x,y,z at 0,0,0. `CameraAlignmentGridUnitSizeFeet` defaults to 3 feet as the grid unit spacing size. `EnableCameraAlignmentGrid2`, a second grid is also available and should be used.
+
+This will show a grid centered at the exact location where you stand when you reset your center space in Beat Saber when holding the meta button on your controller for Quest devices. The 2nd grid should be placed closer or further from the camera to provide additional perspective.
+
+Stand exactly where you plan to record yourself. Mark your feet with tape and place a mark on the wall or greenscreen at the point you are staring at so that you can reset your play space again to this exact position in the future.
+
+Using `AutoBS Mixed Reality Portals`, you can see the grid floating in your apartment. You can then place light stands (or similar objects) with tape marks lined up with the virtual grid intersection markers. I place one stand at the left grid edge and a second light stand at one of the grid lines from the 2nd grid. I also put a tape mark on the floor under each light stand. 
+
+Then using `CameraPlus` Mod (easier than using Camera2 Mod for this particular use case), you can position your virtual camera on top of your real camera which you can also see in the AutoBS Mixed Reality Portal. 
+
+Then in `Virtual Desktop`, observe `OBS` (or whatever recording software you use to composite your greenscreen with Beat Saber). You can see the light stands with tape marks and your virtual grid markers together. You need to see OBS and Beat Saber at the same time in Virtual Desktop. Now in Virtual Desktop, right click Beat Saber to get CameraPlus camera settings to pop-up, where you can manipulate your virtual camera's FOV, rotation and position in precise increments until the light stand tape marks line up with the virtual grid markers. Your virtual and real camera are now aligned!
+
 Now you can turn off the grid and use the floor and wall tape marks to reset your space if needed when you are ready to record.
+
 Video tutorial link coming soon. 
+
 | | |
 |--|--|
 | ![AutoBS Mod Camera Alignment Grids](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20-%20no%20tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20%20-%20Marker%20Sets%20Only.jpg) |
+
+AutoBS.json file default settings:
+```json
+"EnableCameraAlignmentGrid1": false,
+  "CameraAlignmentGrid1OriginFeet": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "EnableCameraAlignmentGrid2": false,
+  "CameraAlignmentGrid2OriginFeet": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -3.0
+  },
+  "EnableCameraAlignmentVerticalMarkerSet1": false,
+  "CameraAlignmentVerticalMarkerSet1OriginFeet": {
+    "x": -3.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "EnableCameraAlignmentVerticalMarkerSet2": false,
+  "CameraAlignmentVerticalMarkerSet2OriginFeet": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -3.0
+  },
+  "EnableCameraAlignmentVerticalMarkerSet3": false,
+  "CameraAlignmentVerticalMarkerSet3OriginFeet": {
+    "x": 3.0,
+    "y": 0.0,
+    "z": -3.0
+  },
+  "CameraAlignmentGridDisplayLines": true,
+  "CameraAlignmentMarkerDiameterFeet": 0.02,
+  "CameraAlignmentGridUnitSizeFeet": 3.0,
+```

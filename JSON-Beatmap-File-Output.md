@@ -27,3 +27,12 @@ Start Beat Saber and simply begin to play any map difficulty and the file(s) wil
 By default, the `TurnOffJSONDatOutputAfterOneMapPlay` config setting is set to `true`. This means all the output settings will revert to `false` after one play. You can set this to `false` if you want to generate multiple files in one session every time you play a difficulty. After quitting Beat Saber, this will revert back to `true` and all outputs to `false`. This makes sure you don't accidentally leave this on. If you generate consecutive maps for the same song, it will overwrite the 'Info.AutoBS.dat' file each time. You will need to edit 'Info.AutoBS.dat' to replace the original beatmap file names with the generated file names. 
 
 For all output versions, you must also set the `OutputJsonSongSampleRate` config setting. This is the sample rate of the audio file for the song. It will default to `44100`. The map will be out-of-sync if this is not correct. Most songs are `44100` or `48000`. (In Windows, right click the song (.egg, .ogg, .mp3, or .wav file), choose PROPERTIES>DETAILS to see the sample rate.)
+
+AutoBS.json default settings:
+```json
+"TurnOffJSONDatOutputAfterOneMapPlay": true,
+"OutputV2JsonToSongFolder_NoArcsNoChainsNoMapExtWalls": false,
+"OutputV3JsonToSongFolder": false,
+"OutputV4JsonToSongFolder": false,
+"OutputJsonSongSampleRate": 44100
+```

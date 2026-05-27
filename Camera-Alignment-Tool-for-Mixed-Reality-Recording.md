@@ -35,6 +35,10 @@ Then using `CameraPlus` Mod (easier than using Camera2 Mod for this particular u
 
 Then in `Virtual Desktop`, observe `OBS` (or whatever recording software you use to composite your greenscreen with Beat Saber). You can see the light stands with tape marks and your virtual grid markers together. You need to see OBS and Beat Saber at the same time in Virtual Desktop. Now in Virtual Desktop, right click Beat Saber to get CameraPlus camera settings to pop-up, where you can manipulate your virtual camera's FOV, rotation and position in precise increments until the light stand tape marks line up with the virtual grid markers. Your virtual and real camera are now aligned!
 
+| | |
+|--|--|
+| ![AutoBS Mod Camera Alignment Grids](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20-%20Both%20Tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20live.jpg) |
+
 ## Step 6
 
 Now you can turn off the grid and use the floor and wall tape marks to reset your space if needed when you are ready to record.

@@ -1,3 +1,10 @@
+The original 360fyer generated awesome walls. This version adds `Generated Extension Walls` walls and creates tons of walls and particle walls to help enliven the boring 360 environment. But you can add this to any environment. This is designed to work with `Mapping Extensions` mod. Many of the walls types will still work in a modified and reduced way without the mod.
+
+- NOTE: Dense walls can be claustrophobic and distracting, but you can disable them, reduce them, or move them away from your play space if you like (using `Min Distance` for each wall type).
+- NOTE: Scoring is disabled when using auto walls.
+
+<p align="center"><img src="https://github.com/procedure1/AutoBS/blob/bs-1.42/Beat-Saber-AutoBS-Mod-Auto-Arcs-Chains-Walls-Lights.gif" alt="AutoBS Auto Arcs Chains Walls Lights"></p>
+
 ## Existing Wall Manipulation
 
 Alters walls that already exist in the original base map. Disables scoring if the map is altered.

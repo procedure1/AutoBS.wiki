@@ -1,3 +1,11 @@
+## Arcitect
+
+`Arcitect` automatically adds arcs and chains to maps that don't have them. Not as good as a human, of course! But better than nothing. Long-duration chains are available, but the slices can become difficult to hit when chains get too long. ***HINT: Set `Arc Rotation Mode` to `No Restrictions` for more challenging arcs.***
+
+<p align="center"><img src="https://github.com/procedure1/AutoBS/blob/bs-1.42/Beat-Saber-AutoBS-Mod-Auto-Arcs-Chains-Walls-Lights.gif" alt="AutoBS Auto Arcs Chains Walls Lights"></p>
+
+- NOTE: Arcs and Chains added to a map would change the scoring, so I have disabled score submission for maps with generated chains.
+
 ## Arcitect – Arcs
 
 Generates Arcs if they do not exist already in a map. This alters scoring, so scoring will be disabled. These are based on notes.

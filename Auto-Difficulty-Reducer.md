@@ -1,6 +1,6 @@
 ## Auto Difficulty Reducer
 
-Automated version of the DiffReducer mod by Kylemc. Thanks again, Kyle! Set it and forget it! The consequence is this alters the original map! Sorry to all the great mappers. But now novices can play most any map! Disables score submission if map is altered.
+Automated version of the DiffReducer mod by Kylemc. Thanks again, Kyle! This new version is automated to reduce difficulty on all maps above the note per second threshold that a user sets. Set it and forget it! It is also designed to attempt to keep a map's rhythmic structure as much as possible. It's not perfect! This reduces difficulty by removing notes. Complex swing patterns are still difficult even with reduced note quantity. Sorry to the genius mappers out there! But at least this gives more toddlers like me a chance to play your awesome maps... Disables score submission if map is altered.
 
 | Option                       | Description |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

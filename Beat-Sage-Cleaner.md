@@ -1,6 +1,8 @@
 ## Beat Sage Cleaner
 
-Fixes some typical problems for Beat Sage generated maps. Disables scoring if the map is altered.
+Can remove some impossible note combinations common with `Beat Sage`-generated maps. It shortens long crouch walls and removes stray notes (notes many seconds away from the main body of song notes) at the start or end of maps.
+
+- NOTE: Altered maps have scoring disabled.
 
 | Option                           | Description                                                                                                                                                                                                                         |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

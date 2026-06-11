@@ -19,6 +19,12 @@ Rotation size and frequency can be adjusted in the menu, and headset FOV limits 
 
 - ***Option 3: To go even bigger, use Option 2 and set `Min Rotation Size` = 30. You will likely need to reduce `Rot Speed Multiplier` quite a bit. You can start trimming around the edges of your peripheral vision with `FOV Time Window`. Increase it a bit to reduce a little of the large jumps at the periphery.***
 
+
+#### Aeroluna's `Technicolor` mod is awesome with 360fyer!
+
+<p align="center"><img style="max-width: 480px;" src="https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/AutoBS-Big-Lasers-Big-Walls-Technicolor.gif" alt="360fyer Returns!"></p>
+
+
 ## 360fyer – Rotation Settings
 
 

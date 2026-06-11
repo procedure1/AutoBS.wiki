@@ -2,7 +2,7 @@
 
 Change the music volume, note speed (NJS) and note spawn distance (JD) during gameplay with your controller. Music reverts to default volume after a map is finished. Careful not to harm your ears or your headset! Allows up to +6db of adjustment to volume. Disables score submission if speed is altered.
 
-<p align="center"><img src="https://github.com/procedure1/AutoBS/blob/bs-1.42/Beat-Saber-AutoBS-Mod-Live-NJS-Control.gif" alt="AutoBS Live NJS Control"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/Beat-Saber-AutoBS-Mod-Live-NJS-Control.gif" alt="AutoBS Live NJS Control"></p>
 		
 | Option                       | Description |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

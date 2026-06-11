@@ -17,7 +17,7 @@ A more advanced and cleaner option to grids exists called `Vertical Marker Sets`
 
 | | |
 |--|--|
-| ![AutoBS Mod Camera Alignment Grids](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20-%20no%20tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20%20-%20Marker%20Sets%20Only.jpg) |
+| ![AutoBS Mod Camera Alignment Grids](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/AutoBS%20Camera%20Alignment%20Grid%20-%20no%20tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/AutoBS%20Camera%20Alignment%20Grid%20%20-%20Marker%20Sets%20Only.jpg) |
 
 ## Step 2
 
@@ -37,7 +37,7 @@ Then in `Virtual Desktop`, observe `OBS` (or whatever recording software you use
 
 | | |
 |--|--|
-| ![AutoBS Mod Camera Alignment Grids](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20-%20Both%20Tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://github.com/procedure1/AutoBS/blob/bs-1.42/AutoBS%20Camera%20Alignment%20Grid%20live.jpg) |
+| ![AutoBS Mod Camera Alignment Grids](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/AutoBS%20Camera%20Alignment%20Grid%20-%20Both%20Tripods.jpg) |  ![AutoBS Mod Camera Alignment Marker Sets](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/AutoBS%20Camera%20Alignment%20Grid%20live.jpg) |
 
 ## Step 6
 

@@ -2,7 +2,7 @@
 
 Create circular or rectangular portals to see Beat Saber through a floating mixed reality window. There is a ring-style portal for 360 maps.
 
-<p align="center"><img src="https://github.com/procedure1/AutoBS/blob/bs-1.42/Beat-Saber-AutoBS-Mod-Mixed-Reality-Portals.gif" alt="AutoBS Auto Mixed Reality Portals"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/Beat-Saber-AutoBS-Mod-Mixed-Reality-Portals.gif" alt="AutoBS Auto Mixed Reality Portals"></p>
 
 - NOTE: Requires `Virtual Desktop App`. Turn on Streaming > VR Passthrough > Environment checkbox. 
 
@@ -12,7 +12,7 @@ Video tutorial link coming soon.
 
 | | |
 |--|--|
-| ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://github.com/procedure1/AutoBS/blob/bs-1.42/Virtual-Desktop-Configuration-1.jpg) |  ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://github.com/procedure1/AutoBS/blob/bs-1.42/Virtual-Desktop-Configuration-2.jpg) |
+| ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/Virtual-Desktop-Configuration-1.jpg) |  ![AutoBS Beat Saber Automation Mod Mixed Reality Portal Setup](https://raw.githubusercontent.com/procedure1/AutoBS/bs-1.42/images/Virtual-Desktop-Configuration-2.jpg) |
 
 
 | Option                       | Description |

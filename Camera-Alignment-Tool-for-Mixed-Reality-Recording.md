@@ -1,6 +1,8 @@
 ## Camera Alignment Tool for Mixed Reality Recording
 
-Mixed Reality Portals allow a new way, in my opinion, to help record mixed reality videos using green screen to place your physical body into the virtual Beat Saber environment. For your virtual sabers to line up with your hands and controllers in the real world, your virtual camera must line up perfectly with your real camera. This tool can make aligning the cameras a little easier.
+- NOTE: If you use the LIV app, then this tool is NOT really relevant.
+
+Mixed Reality Portals and the CameraPlus mod together allow a new way, in my opinion, to help record mixed reality videos using green screen to place your physical body into the virtual Beat Saber environment. For your virtual sabers to line up with your hands and controllers in the real world, your virtual camera must line up perfectly with your real camera. This tool can make aligning the cameras a little easier.
 
 ## Step 1 
 

@@ -1,4 +1,5 @@
-Welcome to the AutoBS wiki!
+Welcome to the AutoBS wiki! 
+* Feel free to ask any questions you may have in "Issues" or "Discussions".
 
 # AutoBS Menu Settings and Config file for Beat Saber v1.42
 
